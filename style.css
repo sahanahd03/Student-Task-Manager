@@ -1,0 +1,224 @@
+body {
+    background-color: #e8f0fe;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+h1 {
+    color: #244a91;
+    font-size: 35px;
+}
+
+h2 {
+    color: #333333;
+}
+
+p {
+    color: #555555;
+    font-size: 18px;
+}
+input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #244a91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+li {
+    margin: 15px;
+    font-size: 18px;
+}
+.subtitle {
+    color: #666666;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+#taskSummary {
+    font-weight: bold;
+    color: #244a91;
+    margin-top: 25px;
+}
+
+#taskList {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0;
+}
+
+#taskList li {
+    background-color: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    list-style: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+#taskList li {
+    text-align: left;
+}
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+#taskList li {
+    text-align: left;
+}
+/* Professional Task Card Design */
+
+#taskList li {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    text-align: left;
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+}
+/* Button Hover Effect */
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #162f63;
+    transform: scale(1.05);
+}
+h1 {
+    color: #183b70;
+    font-size: 36px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+.subtitle {
+    color: #52647d;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+/* Add Task Button Styling */
+
+button {
+    background-color: #1d4ed8;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 11px 18px;
+}
+/* Input Box Design */
+
+input, select {
+    padding: 12px;
+    border: 1px solid #b8c7dc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 5px rgba(29, 78, 216, 0.3);
+}
+/* Task Summary Design */
+
+#taskSummary {
+    background-color: #dbeafe;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #183b70;
+    margin: 25px auto;
+}
+/* Search Box Design */
+
+#searchInput {
+    width: 280px;
+    padding: 12px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+#searchInput:focus {
+    border-color: #1d4ed8;
+}
+/* Main Page Layout */
+
+body {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+/* Footer Design */
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    color: #52647d;
+    font-size: 14px;
+    text-align: center;
+    border-top: 1px solid #cbd5e1;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    input, select {
+        width: 90%;
+        margin: 8px auto;
+    }
+
+    #searchInput {
+        width: 90%;
+    }
+
+    #taskList li {
+        padding: 12px;
+    }
+
+    button {
+        margin: 5px;
+    }
+}

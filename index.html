@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Student Task Manager</h1>
+<p class="subtitle">Plan your day. Manage your tasks. Achieve your goals!</p>
+    <p>Welcome to my first personal project!</p>
+
+    <h2>Manage Your Daily Tasks</h2>
+
+    <p>Organize your assignments, studies and daily activities.</p>
+    <input type="text" id="taskInput" placeholder="Enter your task">
+    <input type="date" id="taskDate">
+    <select id="taskPriority">
+    <option value="Low">Low Priority</option>
+    <option value="Medium">Medium Priority</option>
+    <option value="High">High Priority</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+<input
+    type="text"
+    id="searchInput"
+    placeholder="Search your tasks..."
+    oninput="searchTasks()"
+>
+<button onclick="clearSearch()">Clear Search</button>
+<p id="taskSummary">Total Tasks: 0 | Completed: 0</p>
+
+<ul id="taskList"></ul>
+<footer>
+    <p>© 2026 Student Task Manager | Created by Me</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
